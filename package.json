@@ -1,0 +1,27 @@
+{
+  "name": "market-sentiment-dashboard",
+  "private": true,
+  "version": "0.5.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.0.0",
+    "@commitlint/config-conventional": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "husky": "^9.0.0",
+    "vite": "^6.0.0",
+    "vitest": "^3.0.0"
+  }
+}
